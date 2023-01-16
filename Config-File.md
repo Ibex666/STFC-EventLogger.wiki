@@ -1,4 +1,4 @@
-# How to
+How to setup your config files properly
 
 ## DisplayName
 ```YAML
