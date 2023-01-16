@@ -1,19 +1,19 @@
 How to setup your config files properly
 
-## DisplayName
+# DisplayName
 ```YAML
 DisplayName: "Multi Task"
 ```
 It's just the name that will be shown in the Scanner configuration Drop Down List for this config file
 ![image](https://user-images.githubusercontent.com/116633966/212661119-2067f424-cc17-460f-8d5b-008cd07971bc.png)
 
-## MaxParallelTasks
+# MaxParallelTasks
 ```YAML
 MaxParallelTasks: 8
 ```
 Amount of used logical processors for OCR. Should be equal or less than your logical processors on your CPU.
 
-## UseInvertedImages
+# UseInvertedImages
 ```YAML
 UseInvertedImages: true
 ```
@@ -23,32 +23,32 @@ Possible values:
 * true
 * false
 
-## AllianceListAnalyzerRect
+# AllianceListAnalyzerRect
 ```YAML
 AllianceListAnalyzerRect: "3535, 200, 3735, 2015"
 ```
 
-## AllianceListBP
+# AllianceListBP
 ```YAML
 AllianceListBP: "245, 625, 3535, 3800"
 ```
 
-## EventListAnalyzerRect
+# EventListAnalyzerRect
 ```YAML
 EventListAnalyzerRect: "3600, 225, 3800, 2015"
 ```
 
-## EventListBP
+# EventListBP
 ```YAML
 EventListBP: "420, 1000, 3450, 3830"
 ```
 
-## RectSsTypeAnalyzer
+# RectSsTypeAnalyzer
 ```YAML
 RectSsTypeAnalyzer: "160, 20, 430, 80"
 ```
 
-## AccuracyPowerBrushLimits
+# AccuracyPowerBrushLimits
 ```YAML
 AccuracyPowerBrushLimits:
 - "0, 0.333, #ffd44545"
@@ -70,7 +70,7 @@ result
 ![image](https://user-images.githubusercontent.com/116633966/212685617-e1ef4030-ca81-4139-b485-ed0415b813c6.png)
 
 
-## AccuracyScoreBrushLimits
+# AccuracyScoreBrushLimits
 ```YAML
 AccuracyScoreBrushLimits:
 - "0, 0.333, #ffd44545"
@@ -82,7 +82,7 @@ Determines the background color in the column 'Score Accuracy' depending on the 
 [same as AccuracyPowerBrushLimits](https://github.com/Ibex666/STFC-EventLogger/wiki#accuracypowerbrushlimits)
 
 
-## AccuracyLevelBrushLimits
+# AccuracyLevelBrushLimits
 ```YAML
 AccuracyLevelBrushLimits:
 - "0, 0.1, #ffd44545"
@@ -93,7 +93,7 @@ Determines the background color in the column 'Level' depending on the accuracy.
 
 [same as AccuracyPowerBrushLimits](https://github.com/Ibex666/STFC-EventLogger/wiki#accuracypowerbrushlimits)
 
-## UseCopiedDataHeader
+# UseCopiedDataHeader
 ```YAML
 UseCopiedDataHeader: true
 ```
@@ -103,10 +103,10 @@ Possible values:
 * true
 * false
 
-## CopiedDataHeader
+# CopiedDataHeader
 Header output when copying data and [UseCopiedDataHeader](https://github.com/Ibex666/STFC-EventLogger/wiki#usecopieddataheader) is _**true**_
 
-### Example 1
+## Example 1
 
 config ("**\t** = Tab" default column separator used for Excel)
 
@@ -118,7 +118,7 @@ result
 
 ![image](https://user-images.githubusercontent.com/116633966/212674248-a57e07d9-c8eb-4101-9f7a-7b62ef42f00b.png)
 
-## CopiedDataFormat
+# CopiedDataFormat
 Format sequence for the copied data.
 
 Sequence can be adjusted as desired and each field can be specified as many times as desired.
@@ -133,7 +133,7 @@ Possible field names:
 * PowerRanking
 * EventRanking
 
-### Example 1
+## Example 1
 
 config
 
@@ -145,7 +145,7 @@ result
 
 ![image](https://user-images.githubusercontent.com/116633966/212675595-895e0d29-2e5d-4a23-8ec8-84e4ae0a3cdc.png)
 
-### Example 2
+## Example 2
 
 config
 
