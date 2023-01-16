@@ -1,8 +1,5 @@
 Welcome to the STFC-EventLogger wiki!
 
-soon...
-
-
 # Config file
 ## DisplayName
 ```YAML
@@ -52,13 +49,27 @@ EventListBP: "420, 1000, 3450, 3830"
 RectSsTypeAnalyzer: "160, 20, 430, 80"
 ```
 
-## AccuracyLevelBrushLimits
+## AccuracyPowerBrushLimits
 ```YAML
-AccuracyLevelBrushLimits:
-- "0, 0.1, #ffd44545"
-- "0.101, 0.25, #ffff7545"
-- "0.251, 0.5, #fffff156"
+AccuracyPowerBrushLimits:
+- "0, 0.333, #ffd44545"
+- "0.334, 0.5, #ffff7545"
+- "0.501, 0.8, #fffff156"
 ```
+Determines the background color in the column 'Power Accuracy' depending on the accuracy.
+
+Any number of from/to areas can be defined, each of which has a different color.
+
+Format of area definition:
+
+format: `"0, 0.333, #ffd44545"`
+
+means: `"from 0%, to 33.3%, Red"`
+
+result
+
+![image](https://user-images.githubusercontent.com/116633966/212685617-e1ef4030-ca81-4139-b485-ed0415b813c6.png)
+
 
 ## AccuracyScoreBrushLimits
 ```YAML
@@ -67,14 +78,21 @@ AccuracyScoreBrushLimits:
 - "0.334, 0.5, #ffff7545"
 - "0.501, 0.8, #fffff156"
 ```
+Determines the background color in the column 'Score Accuracy' depending on the accuracy.
 
-## AccuracyPowerBrushLimits
+[same as AccuracyPowerBrushLimits](https://github.com/Ibex666/STFC-EventLogger/wiki#accuracypowerbrushlimits)
+
+
+## AccuracyLevelBrushLimits
 ```YAML
-AccuracyPowerBrushLimits:
-- "0, 0.333, #ffd44545"
-- "0.334, 0.5, #ffff7545"
-- "0.501, 0.8, #fffff156"
+AccuracyLevelBrushLimits:
+- "0, 0.1, #ffd44545"
+- "0.101, 0.25, #ffff7545"
+- "0.251, 0.5, #fffff156"
 ```
+Determines the background color in the column 'Level' depending on the accuracy.
+
+[same as AccuracyPowerBrushLimits](https://github.com/Ibex666/STFC-EventLogger/wiki#accuracypowerbrushlimits)
 
 ## UseCopiedDataHeader
 ```YAML
