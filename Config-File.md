@@ -61,9 +61,10 @@ Any number of from/to areas can be defined, each of which has a different color.
 
 Format of area definition:
 
-format: `"0, 0.333, #ffd44545"`
-
-means: `"from 0%, to 33.3%, Red"`
+```
+format: "0, 0.333, #ffd44545"
+meaning: "from 0%, to 33.3%, Red"
+```
 
 result
 
