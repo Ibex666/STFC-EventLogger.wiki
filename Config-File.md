@@ -25,28 +25,48 @@ Possible values:
 
 # AllianceListAnalyzerRect
 ```YAML
+# Rectangle "X1, Y1, X2, Y2"
 AllianceListAnalyzerRect: "3535, 200, 3735, 2015"
 ```
+Scan area to analyze Alliance List screenshots
+
+![AllianceListAnalyzerRect](https://user-images.githubusercontent.com/116633966/212752558-7df313a4-2b43-462a-a9d3-553e3ea5d96a.png)
 
 # AllianceListBP
 ```YAML
+# BoundaryPoints "X1, X2, X3, X4"
 AllianceListBP: "245, 625, 3535, 3800"
 ```
+Alliance List boundary points
+
+![AllianceListBP](https://user-images.githubusercontent.com/116633966/212752575-b56a802b-c43b-4f00-a731-266eed780900.png)
 
 # EventListAnalyzerRect
 ```YAML
+# Rectangle "X1, Y1, X2, Y2"
 EventListAnalyzerRect: "3600, 225, 3800, 2015"
 ```
+Scan area to analyze the Event List screenshots
+
+![EventListAnalyzerRect](https://user-images.githubusercontent.com/116633966/212752635-108e9ef5-f564-4689-8a20-b94cfef9e1db.png)
 
 # EventListBP
 ```YAML
+# BoundaryPoints "X1, X2, X3, X4"
 EventListBP: "420, 1000, 3450, 3830"
 ```
+Event List boundary points
+
+![EventListBP](https://user-images.githubusercontent.com/116633966/212752651-83ca5f27-ba57-402c-bf6b-2d84e8b94ab4.png)
 
 # RectSsTypeAnalyzer
 ```YAML
+# Rectangle "X1, Y1, X2, Y2"
 RectSsTypeAnalyzer: "160, 20, 430, 80"
 ```
+Scan area to analyze the type (alliance or event) of the screenshot
+
+![RectSsTypeAnalyzer](https://user-images.githubusercontent.com/116633966/212752668-2f8dc591-0102-49c9-a8a2-1063d964ff5d.png)
 
 # AccuracyPowerBrushLimits
 ```YAML
