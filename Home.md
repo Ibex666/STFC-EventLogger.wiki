@@ -31,8 +31,7 @@ Determines if all images should be inverted additionally before they are scanned
 ## AccuracyPowerBrushLimits
 
 ## UseCopiedDataHeader
-Determines whether a header should be output when copying data.
-[here](https://github.com/Ibex666/STFC-EventLogger/wiki#copieddataheader)
+Determines whether a [header](https://github.com/Ibex666/STFC-EventLogger/wiki#copieddataheader) should be output when copying data.
 
 ## CopiedDataHeader
 
