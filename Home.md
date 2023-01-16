@@ -102,7 +102,9 @@ result
 ![image](https://user-images.githubusercontent.com/116633966/212674248-a57e07d9-c8eb-4101-9f7a-7b62ef42f00b.png)
 
 ## CopiedDataFormat
-Format for the copied data.
+Format sequence for the copied data.
+
+Sequence can be adjusted as desired and each field can be specified as many times as desired.
 
 Field names must be between <>
 
