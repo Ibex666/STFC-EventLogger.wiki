@@ -3,42 +3,99 @@ Welcome to the STFC-EventLogger wiki!
 soon...
 
 
-# The Config file
+# Config file
 ## DisplayName
+```YAML
+DisplayName: "Multi Task"
+```
 It's just the name that will be shown in the Scanner configuration Drop Down List for this config file
 ![image](https://user-images.githubusercontent.com/116633966/212661119-2067f424-cc17-460f-8d5b-008cd07971bc.png)
 
 ## MaxParallelTasks
+```YAML
+MaxParallelTasks: 8
+```
 Amount of used logical processors for OCR. Should be equal or less than your logical processors on your CPU.
 
 ## UseInvertedImages
-Determines if all images should be inverted additionally before they are scanned. Gives slightly better results.
+```YAML
+UseInvertedImages: true
+```
+Determines if all images should be inverted additionally before they are scanned. Gives slightly better results when set to _**true**_.
+
+Possible values:
+* true
+* false
 
 ## AllianceListAnalyzerRect
+```YAML
+AllianceListAnalyzerRect: "3535, 200, 3735, 2015"
+```
 
 ## AllianceListBP
+```YAML
+AllianceListBP: "245, 625, 3535, 3800"
+```
 
 ## EventListAnalyzerRect
+```YAML
+EventListAnalyzerRect: "3600, 225, 3800, 2015"
+```
 
 ## EventListBP
+```YAML
+EventListBP: "420, 1000, 3450, 3830"
+```
 
 ## RectSsTypeAnalyzer
+```YAML
+RectSsTypeAnalyzer: "160, 20, 430, 80"
+```
 
 ## AccuracyLevelBrushLimits
+```YAML
+AccuracyLevelBrushLimits:
+- "0, 0.1, #ffd44545"
+- "0.101, 0.25, #ffff7545"
+- "0.251, 0.5, #fffff156"
+```
 
 ## AccuracyScoreBrushLimits
+```YAML
+AccuracyScoreBrushLimits:
+- "0, 0.333, #ffd44545"
+- "0.334, 0.5, #ffff7545"
+- "0.501, 0.8, #fffff156"
+```
 
 ## AccuracyPowerBrushLimits
+```YAML
+AccuracyPowerBrushLimits:
+- "0, 0.333, #ffd44545"
+- "0.334, 0.5, #ffff7545"
+- "0.501, 0.8, #fffff156"
+```
 
 ## UseCopiedDataHeader
+```YAML
+UseCopiedDataHeader: true
+```
 Determines whether a [header](https://github.com/Ibex666/STFC-EventLogger/wiki#copieddataheader) should be output when copying data.
+
+Possible values:
+* true
+* false
 
 ## CopiedDataHeader
 Header output when copying data and [UseCopiedDataHeader](https://github.com/Ibex666/STFC-EventLogger/wiki#usecopieddataheader) is _**true**_
 
-example config ("**\t** = Tab" default column separator used for Excel)
+### Example 1
 
-![image](https://user-images.githubusercontent.com/116633966/212674149-062cf850-520a-475f-b8f2-3c3ed5bfced7.png)
+config ("**\t** = Tab" default column separator used for Excel)
+
+```YAML
+CopiedDataHeader: "Name\tLevel\tPower\tScore\tPowerRanking\tEventRanking"
+```
 
 result
 
@@ -61,7 +118,9 @@ Possible field names:
 
 config
 
-![image](https://user-images.githubusercontent.com/116633966/212675214-0677d038-24fc-4883-a96a-5850aa97ba3d.png)
+```YAML
+CopiedDataFormat: "<Name>\t<Level>\t<Power>\t<Score>\t<PowerRanking>\t<EventRanking>"
+```
 
 result
 
@@ -71,7 +130,9 @@ result
 
 config
 
-![image](https://user-images.githubusercontent.com/116633966/212676510-7092b2b4-42af-4249-97b9-b93c4d13157d.png)
+```YAML
+CopiedDataFormat: "<EventRanking>\t<Name>\t<Level>\t<Score>\t\t\t<PowerRanking>\t<Name>\t<Level>\t<Power>"
+```
 
 result
 
