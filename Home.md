@@ -32,7 +32,7 @@ Determines if all images should be inverted additionally before they are scanned
 
 ## UseCopiedDataHeader
 Determines whether a header should be output when copying data.
-[here](https://github.com/Ibex666/STFC-EventLogger/wiki/Home/#copieddataheader)
+[here](https://github.com/Ibex666/STFC-EventLogger/wiki#copieddataheader)
 
 ## CopiedDataHeader
 
