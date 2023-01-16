@@ -1,6 +1,18 @@
 Welcome to the STFC-EventLogger wiki!
-
-
-# How to create a configuration file
-
 soon...
+
+# The Config file
+### DisplayName
+### MaxParallelTasks
+### UseInvertedImages
+### AllianceListAnalyzerRect
+### AllianceListBP
+### EventListAnalyzerRect
+### EventListBP
+### RectSsTypeAnalyzer
+### AccuracyLevelBrushLimits
+### AccuracyScoreBrushLimits
+### AccuracyPowerBrushLimits
+### UseCopiedDataHeader
+### CopiedDataHeader
+### CopiedDataFormat
