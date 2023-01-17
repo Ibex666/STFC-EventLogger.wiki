@@ -101,7 +101,7 @@ AccuracyScoreBrushLimits:
 ```
 Determines the background color in the column 'Score Accuracy' depending on the accuracy.
 
-[same as AccuracyPowerBrushLimits](https://github.com/Ibex666/STFC-EventLogger/wiki#accuracypowerbrushlimits)
+[same as AccuracyPowerBrushLimits](https://github.com/Ibex666/STFC-EventLogger/wiki/Config-File#accuracypowerbrushlimits)
 
 
 # AccuracyLevelBrushLimits
@@ -113,7 +113,7 @@ AccuracyLevelBrushLimits:
 ```
 Determines the background color in the column 'Level' depending on the accuracy.
 
-[same as AccuracyPowerBrushLimits](https://github.com/Ibex666/STFC-EventLogger/wiki#accuracypowerbrushlimits)
+[same as AccuracyPowerBrushLimits](https://github.com/Ibex666/STFC-EventLogger/wiki/Config-File#accuracypowerbrushlimits)
 
 # UseCopiedDataHeader
 ```YAML
