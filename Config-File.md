@@ -72,8 +72,8 @@ Scan area to analyze the type (alliance or event) of the screenshot
 ```YAML
 AccuracyPowerBrushLimits:
 - "0, 0.333, #ffd44545"
-- "0.334, 0.5, #ffff7545"
-- "0.501, 0.8, #fffff156"
+- "0.334, 0.5, #ff7545"
+- "0.501, 0.8, Yellow"
 ```
 Determines the background color in the column 'Power Accuracy' depending on the accuracy.
 
@@ -85,6 +85,7 @@ Format of area definition:
 format: "0, 0.333, #ffd44545"
 meaning: "from 0%, to 33.3%, Red"
 ```
+Colors can be defined as ARGB (hex), RGB (hex) or as Name.
 
 result
 
