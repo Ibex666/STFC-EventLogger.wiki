@@ -119,14 +119,14 @@ Determines the background color in the column 'Level' depending on the accuracy.
 ```YAML
 UseCopiedDataHeader: true
 ```
-Determines whether a [header](https://github.com/Ibex666/STFC-EventLogger/wiki#copieddataheader) should be output when copying data.
+Determines whether a [header](https://github.com/Ibex666/STFC-EventLogger/wiki/Config-File#copieddataheader) should be output when copying data.
 
 Possible values:
 * true
 * false
 
 # CopiedDataHeader
-Header output when copying data and [UseCopiedDataHeader](https://github.com/Ibex666/STFC-EventLogger/wiki#usecopieddataheader) is _**true**_
+Header output when copying data and [UseCopiedDataHeader](https://github.com/Ibex666/STFC-EventLogger/wiki/Config-File#usecopieddataheader) is _**true**_
 
 ## Example 1
 
